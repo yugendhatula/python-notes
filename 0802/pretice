@@ -1,0 +1,134 @@
+# # voting age check progam
+
+# age =  int(input("Enter your age: "))
+# if age >= 18:
+#     print("You are eligible to vote ")
+# else:
+#     print("You are not eligible to vote wait until you get 18.")
+
+ 
+
+# # First 10 prime numberd using loop and if-else 
+# primes = []
+# num = 2 
+# while len(primes) < 10:
+#     if all(num % i !=0 for i in range(2,int(num**0.5) + 1)):
+#         primes.append(num)
+#     num += 1
+
+#     print(primes)
+
+ 
+# # Print  prime numbers from 100 to 500 using while loop 
+
+# num = 100 
+
+
+# while num <= 500: 
+#     print(num, end=" ")
+#     num += 1 
+
+# # Prime numbers from 100 to 500 uisng while loop 
+
+# num = 100 
+
+# while num <= 500:
+#     if num > 1: 
+#         for i in range(2, int(num **0.5) + 1):
+#             if num % i == 0:
+#                 break 
+#             else:
+#                 print(num, end=" ")
+#         num += 1
+
+# fruits = [ 'apple', 'banana', 'mango' ]
+# print(fruits)
+
+# fruits[1] = 'grapes'
+# print(fruits)
+
+
+# print(fruits[1])
+# fruits.remove('mango') 
+# print(fruits)
+# fruits.append('pineapple')
+# print(fruits)
+# fruits.pop()
+# print(fruits)
+
+# fruits = ('apple', 'pineapple', 'mango', 'graps', 'yugendhar' )
+# if 'yugendhar' in fruits:
+#     print("yugendhar are in the list")
+# else:
+#     print("yugendhar are in the list")
+
+# dimensions = (10,20,30)
+# print(dimensions)
+
+# colours = ('orange', 'yugendhar', 'vinny','apple', 'banana')
+# print(colours)
+
+
+# count_2 = numbers.count(2)
+# print(count_2)numbers = (1,2,3,4,5,6,7,8,9)
+
+# for i in range(10):
+#     if i % 2 == 0:
+#         print("even numbers :", i)
+
+
+# num = [0,1,2,3,4,5,6,7,8.9,10,11]
+# for num in range (0,11):
+#     if num%2==0 :
+#         print("even numbers:", num)
+
+
+# import array 
+# nums = array.array('i',[1,2,3])
+# nums.insert(1,10)
+# print(nums)
+
+# nums = array.array('i',[1,2,3])
+# nums.remove(2)
+# print(nums)
+
+# nums = array.array('i',[1,2,3])
+# del nums[0]
+# print(nums)
+
+# nums = array.array('i',[1,2,3])
+# print(len(nums))
+
+# nums = array.array('i',[1,2,3])
+# print(len(nums))
+
+# nums = array.array('i',[1,2,3])
+# print(sum(nums))
+
+# nums = array.array('i',[1,2,3])
+# print(max(nums))
+
+# nums = array.array('i',[1,2,3])
+# # print(min(nums))
+
+# import array
+# nums = array.array('i',  [1,2,3,4,5,6,7,8,9,10])
+# print(nums[0])
+# print(nums[9])
+# print(nums[2:5])
+# print(nums[::-1])
+# nums = array.array('i', [5,10,15,20,25,30])
+# print(nums[:4])
+# print(sum(nums[:4]))
+# print(nums[::4])
+
+# num = array.array('i', [1,2,3,4,5,6,7,8])
+# sum = 0
+# for i in num :
+#     sum+=i
+
+f=open("data.txt")
+expect Exception as e:
+print("Error:"e)
+finally:
+print("File handling attmept ")
